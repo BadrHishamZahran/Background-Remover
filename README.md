@@ -27,7 +27,6 @@ pip install rembg Pillow
 ```
 
 > **Note:** `rembg` will automatically download the AI model (~170 MB) on first run.
-but this already in project with name "u2net.onnx" must insert in this path: "C:/Users/<"pc-name">/.u2net/"
 
 ---
 
